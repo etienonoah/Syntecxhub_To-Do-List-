@@ -32,7 +32,6 @@ function renderTasks() {
     });
 }
 
-// Add a new task
 todoForm.addEventListener('submit', (e) => {
     e.preventDefault();
     const taskText = todoInput.value.trim();
@@ -47,17 +46,15 @@ todoForm.addEventListener('submit', (e) => {
     saveAndRender();
 });
 
-// Toggle complete status
 window.toggleComplete = function(index) {
     tasks[index].completed = !tasks[index].completed;
     saveAndRender();
 };
 
-// Delete a task
+
 window.deleteTask = function(index) {
     tasks.splice(index, 1);
     saveAndRender();
 };
 
-// Initial render on page load
 renderTasks();
